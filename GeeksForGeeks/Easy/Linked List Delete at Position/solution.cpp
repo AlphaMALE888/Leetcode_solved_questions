@@ -1,0 +1,39 @@
+/* Structure of a Linked List node
+class Node {
+public:
+    int data;
+    Node* next;
+    Node(int data) {
+        this->data = data;
+        this->next = nullptr;
+    }
+};*/
+
+class Solution {
+  public:
+    Node* deleteNode(Node* head, int x) {
+        // code here
+        if (head == nullptr) return nullptr;
+
+        if (x == 1) {
+            Node* temp = head;
+            head = head->next;
+            delete temp;
+            return head;
+        }
+
+
+        Node* temp = head;
+        for (int i = 0; i < x - 2; i++) {
+            temp = temp->next;
+        }
+
+
+        Node* fut = temp->next;
+        temp->next = fut->next;
+        delete fut;
+
+        return head;
+        
+    }
+};
