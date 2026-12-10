@@ -49,11 +49,12 @@
     "LeetCode_Two_Sum": true,
     "LeetCode_Reverse_Integer": true,
     "LeetCode_Palindrome_Number": true,
-    "LeetCode_Power_of_Two": true
+    "LeetCode_Power_of_Two": true,
+    "LeetCode_Add_Digits": true
   },
-  "totalSolved": 7,
+  "totalSolved": 8,
   "difficultyCounts": {
-    "easy": 6,
+    "easy": 7,
     "medium": 1,
     "hard": 0,
     "basic": 0
@@ -65,13 +66,14 @@
     "Two Sum",
     "Reverse Integer",
     "Palindrome Number",
-    "Power of Two"
+    "Power of Two",
+    "Add Digits"
   ],
   "currentStreak": 1,
-  "todayCount": 7,
+  "todayCount": 8,
   "lastSyncDate": "2026-12-10",
   "maxStreak": 1,
   "activityHistory": {
-    "2026-12-10": 7
+    "2026-12-10": 8
   }
 }
