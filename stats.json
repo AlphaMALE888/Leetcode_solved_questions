@@ -45,11 +45,12 @@
   "syncedProblems": {
     "GeeksForGeeks_Reverse_Linked_List": true,
     "GeeksForGeeks_Linked_List_Delete_at_Position": true,
-    "GeeksForGeeks_Insert_in_Sorted_List": true
+    "GeeksForGeeks_Insert_in_Sorted_List": true,
+    "LeetCode_Two_Sum": true
   },
-  "totalSolved": 3,
+  "totalSolved": 4,
   "difficultyCounts": {
-    "easy": 3,
+    "easy": 4,
     "medium": 0,
     "hard": 0,
     "basic": 0
@@ -57,13 +58,14 @@
   "todayProblems": [
     "Reverse Linked List",
     "Linked List Delete at Position",
-    "Insert in Sorted List"
+    "Insert in Sorted List",
+    "Two Sum"
   ],
   "currentStreak": 1,
-  "todayCount": 3,
+  "todayCount": 4,
   "lastSyncDate": "2026-12-10",
   "maxStreak": 1,
   "activityHistory": {
-    "2026-12-10": 3
+    "2026-12-10": 4
   }
 }
