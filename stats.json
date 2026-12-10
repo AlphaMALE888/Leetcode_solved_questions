@@ -44,24 +44,26 @@
   },
   "syncedProblems": {
     "GeeksForGeeks_Reverse_Linked_List": true,
-    "GeeksForGeeks_Linked_List_Delete_at_Position": true
+    "GeeksForGeeks_Linked_List_Delete_at_Position": true,
+    "GeeksForGeeks_Insert_in_Sorted_List": true
   },
-  "totalSolved": 2,
+  "totalSolved": 3,
   "difficultyCounts": {
-    "easy": 2,
+    "easy": 3,
     "medium": 0,
     "hard": 0,
     "basic": 0
   },
   "todayProblems": [
     "Reverse Linked List",
-    "Linked List Delete at Position"
+    "Linked List Delete at Position",
+    "Insert in Sorted List"
   ],
   "currentStreak": 1,
-  "todayCount": 2,
+  "todayCount": 3,
   "lastSyncDate": "2026-12-10",
   "maxStreak": 1,
   "activityHistory": {
-    "2026-12-10": 2
+    "2026-12-10": 3
   }
 }
