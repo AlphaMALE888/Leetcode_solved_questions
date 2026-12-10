@@ -47,11 +47,12 @@
     "GeeksForGeeks_Linked_List_Delete_at_Position": true,
     "GeeksForGeeks_Insert_in_Sorted_List": true,
     "LeetCode_Two_Sum": true,
-    "LeetCode_Reverse_Integer": true
+    "LeetCode_Reverse_Integer": true,
+    "LeetCode_Palindrome_Number": true
   },
-  "totalSolved": 5,
+  "totalSolved": 6,
   "difficultyCounts": {
-    "easy": 4,
+    "easy": 5,
     "medium": 1,
     "hard": 0,
     "basic": 0
@@ -61,13 +62,14 @@
     "Linked List Delete at Position",
     "Insert in Sorted List",
     "Two Sum",
-    "Reverse Integer"
+    "Reverse Integer",
+    "Palindrome Number"
   ],
   "currentStreak": 1,
-  "todayCount": 5,
+  "todayCount": 6,
   "lastSyncDate": "2026-12-10",
   "maxStreak": 1,
   "activityHistory": {
-    "2026-12-10": 5
+    "2026-12-10": 6
   }
 }

@@ -5,3 +5,4 @@
 | 3 | [Insert in Sorted List](./GeeksForGeeks/Easy/Insert%20in%20Sorted%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/insert-in-a-sorted-list/1?source=explore) | Easy | 10 Dec 2026 | 11:52 am |
 | 4 | [Two Sum](./LeetCode/Easy/Two%20Sum) | [LeetCode](https://leetcode.com/problems/two-sum/) | Easy | 10 Dec 2026 | 11:57 am |
 | 5 | [Reverse Integer](./LeetCode/Medium/Reverse%20Integer) | [LeetCode](https://leetcode.com/problems/reverse-integer/) | Medium | 10 Dec 2026 | 11:59 am |
+| 6 | [Palindrome Number](./LeetCode/Easy/Palindrome%20Number) | [LeetCode](https://leetcode.com/problems/palindrome-number/) | Easy | 10 Dec 2026 | 12:00 pm |
