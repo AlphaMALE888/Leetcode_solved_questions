@@ -51,31 +51,25 @@
     "LeetCode_Palindrome_Number": true,
     "LeetCode_Power_of_Two": true,
     "LeetCode_Add_Digits": true,
-    "LeetCode_Valid_Perfect_Square": true
+    "LeetCode_Valid_Perfect_Square": true,
+    "GeeksForGeeks_Array_to_Linked_List": true
   },
-  "totalSolved": 9,
+  "totalSolved": 10,
   "difficultyCounts": {
-    "easy": 8,
+    "easy": 9,
     "medium": 1,
     "hard": 0,
     "basic": 0
   },
   "todayProblems": [
-    "Reverse Linked List",
-    "Linked List Delete at Position",
-    "Insert in Sorted List",
-    "Two Sum",
-    "Reverse Integer",
-    "Palindrome Number",
-    "Power of Two",
-    "Add Digits",
-    "Valid Perfect Square"
+    "Array to Linked List"
   ],
-  "currentStreak": 1,
-  "todayCount": 9,
-  "lastSyncDate": "2026-12-10",
-  "maxStreak": 1,
+  "currentStreak": 2,
+  "todayCount": 1,
+  "lastSyncDate": "2026-12-11",
+  "maxStreak": 2,
   "activityHistory": {
-    "2026-12-10": 9
+    "2026-12-10": 9,
+    "2026-12-11": 1
   }
 }

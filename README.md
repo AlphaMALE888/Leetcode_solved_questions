@@ -9,3 +9,4 @@
 | 7 | [Power of Two](./LeetCode/Easy/Power%20of%20Two) | [LeetCode](https://leetcode.com/problems/power-of-two/) | Easy | 10 Dec 2026 | 12:01 pm |
 | 8 | [Add Digits](./LeetCode/Easy/Add%20Digits) | [LeetCode](https://leetcode.com/problems/add-digits/) | Easy | 10 Dec 2026 | 12:01 pm |
 | 9 | [Valid Perfect Square](./LeetCode/Easy/Valid%20Perfect%20Square) | [LeetCode](https://leetcode.com/problems/valid-perfect-square/) | Easy | 10 Dec 2026 | 12:02 pm |
+| 10 | [Array to Linked List](./GeeksForGeeks/Easy/Array%20to%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/introduction-to-linked-list/1?source=explore) | Easy | 11 Dec 2026 | 08:20 pm |
