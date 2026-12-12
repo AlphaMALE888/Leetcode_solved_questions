@@ -52,24 +52,26 @@
     "LeetCode_Power_of_Two": true,
     "LeetCode_Add_Digits": true,
     "LeetCode_Valid_Perfect_Square": true,
-    "GeeksForGeeks_Array_to_Linked_List": true
+    "GeeksForGeeks_Array_to_Linked_List": true,
+    "LeetCode_Rotate_Array": true
   },
-  "totalSolved": 10,
+  "totalSolved": 11,
   "difficultyCounts": {
     "easy": 9,
-    "medium": 1,
+    "medium": 2,
     "hard": 0,
     "basic": 0
   },
   "todayProblems": [
-    "Array to Linked List"
+    "Rotate Array"
   ],
-  "currentStreak": 2,
+  "currentStreak": 3,
   "todayCount": 1,
-  "lastSyncDate": "2026-12-11",
-  "maxStreak": 2,
+  "lastSyncDate": "2026-12-12",
+  "maxStreak": 3,
   "activityHistory": {
     "2026-12-10": 9,
-    "2026-12-11": 1
+    "2026-12-11": 1,
+    "2026-12-12": 1
   }
 }
